@@ -26,15 +26,4 @@ Format: ![Alt Text](url)
 http:// https://github.com/DJD888/NINJA.wiki.git - automatic!
 [NINJA]( https://github.com/DJD888/NINJA.wiki.git)
      
- example universal key standards
-\    backslash `   backtick *    asterisk _    underscore {}   curly braces []   square brackets
-()   parentheses #    hash mark +   plus sign -    minus sign (hyphen) .     dot !     exclamation mark
-
-
-
-
-
-
-
-
-
+ ``
