@@ -1,5 +1,5 @@
-Welcome to the NINJA wiki!
-# H1                      
+[ninja hub](https://github.com/DJD888/NINJA.wiki.git)Welcome to the NINJA wiki!
+# H1   https://github.com/DJD888/NINJA.wiki.git                   
 ## H2                    
 
 NINJA HUB WEB STATION
@@ -19,12 +19,12 @@ NINJA HUB WEB STATION
 1. Item 1 2. Item 2 3. Item 3   * Item 3a   * Item 3b
        
  example
-![GitHub Logo](/images/logo.png)
+![Ninja Hub Logo](/images/logo.png)
 Format: ![Alt Text](url)  
 
  example
-http://github.com - automatic!
-[GitHub](http://github.com)
+http:// https://github.com/DJD888/NINJA.wiki.git - automatic!
+[NINJA]( https://github.com/DJD888/NINJA.wiki.git)
      
  example universal key standards
 \    backslash `   backtick *    asterisk _    underscore {}   curly braces []   square brackets
