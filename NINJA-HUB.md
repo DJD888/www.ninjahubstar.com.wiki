@@ -1,6 +1,4 @@
-[ninja hub](https://github.com/DJD888/NINJA.wiki.git)Welcome to the NINJA wiki!
-# H1   https://github.com/DJD888/NINJA.wiki.git                   
-## H2                    
+https://github.com/DJD888/NINJA.wiki                 
 
 NINJA HUB WEB STATION
 
@@ -13,10 +11,6 @@ NINJA HUB WEB STATION
 1. Item 1 2. Item 2 3. Item 3   * Item 3a   * Item 3b
 1. Item 1 2. Item 2 3. Item 3   * Item 3a   * Item 3b
        
- example
-![Ninja Hub Logo](/images/logo.png)
-Format: ![Alt Text](url)  
-
 <?xml version="1.0" encoding="utf-8"?>
 <LoadTest Name="z" Description="" Owner="" storage="c:\resources\directory\ee63f1eb36b0443687d040076ba933c0.jobagent.tfstemp\278364df-77d1-454a-a4d3-47b666462f3e\z.loadtest" Priority="2147483647" Enabled="true" CssProjectStructure="" CssIteration="" DeploymentItemsEditable="" WorkItemIds="" TraceLevel="None" CurrentRunConfig="Run Settings1" Id="8c504a7b-1caf-4dfd-a0ac-2a5fd9b328bf" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
   <Scenarios>
