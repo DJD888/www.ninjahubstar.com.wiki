@@ -1,6 +1,4 @@
-https://github.com/DJD888/NINJA.wiki                 
-
-NINJA HUB WEB STATION
+   https://github.com/DJD888/NINJA/wiki           NINJA HUB WEB STATION
 
 | Tab-list      | delta         | swag  |
 |  -------------|:-------------:| -----:|
